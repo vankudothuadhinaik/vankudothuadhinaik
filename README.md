@@ -254,6 +254,13 @@ Reduce false-positive framework detection and resolve relative JAR paths against
 **ATTRIBUTION NOTE**  
 jvm-mcp #230 belongs to another contributor (Chandu0501) and is merged upstream; it is not listed as your contribution. Your own jvm-mcp PRs #236 and #238–#242 are merged; CPython #160714 remains your open proposal. The separate #230 PR is not your contribution.
 
+### PROJECT MAINTENANCE
+
+Alongside upstream contributions, I maintain the security and correctness of my own public projects:
+
+- [Food Delivery App #18 — merged](https://github.com/vankudothuadhinaik/Food-Delivery-App/pull/18): validate order items against menu records and calculate prices server-side.
+- [UPI Offline Mesh #16 — merged](https://github.com/vankudothuadhinaik/UPI_Without_Internet/pull/16): correct threat-model claims and document authentication gaps and release gates.
+
 **CPython #160714 — OPEN**  
 `kqueue` interruption-handling proposal and regression test. · [View open proposal ↗](https://github.com/python/cpython/pull/160714)
 

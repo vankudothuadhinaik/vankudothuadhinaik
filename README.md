@@ -28,7 +28,7 @@ Integrated M.Tech candidate in Mathematics & Computing at IIT (ISM) Dhanbad · E
 <tr><td><a href="https://github.com/vankudothuadhinaik/RepoPilot">RepoPilot</a></td><td>Local code indexing, evidence-grounded search, API and dashboard</td><td>Python · SQLite · React</td></tr>
 <tr><td><a href="https://github.com/vankudothuadhinaik/FluxQueue">FluxQueue</a></td><td>Durable jobs, leases, idempotency, retries and dead-letter handling</td><td>FastAPI · PostgreSQL</td></tr>
 <tr><td><a href="https://github.com/vankudothuadhinaik/uptime-sentinel">Uptime Sentinel</a></td><td>Scheduled checks, incidents, worker coordination and status pages</td><td>FastAPI · PostgreSQL</td></tr>
-<tr><td><a href="https://github.com/vankudothuadhinaik/StoreForge">StoreForge</a></td><td>Content-addressed object storage, replicated chunks, immutable versions, repair and recovery workflows</td><td>Python · FastAPI · PostgreSQL · React</td></tr>
+<tr><td><a href="https://github.com/vankudothuadhinaik/HealthStream-ETL">HealthStream ETL</a></td><td>Validated synthetic healthcare ETL with deterministic aggregation and quality reporting</td><td>Python · Standard Library · unittest · GitHub Actions</td></tr>
 <tr><td><a href="https://github.com/vankudothuadhinaik/UPI_Without_Internet">UPI Offline Mesh</a></td><td>Local-only offline-payment simulation with encrypted QR payloads and idempotent settlement; API authentication remains unfinished</td><td>Java · Spring Boot</td></tr>
 <tr><td><a href="https://github.com/vankudothuadhinaik/DataPulse-Analytics">DataPulse Analytics</a></td><td>Event ingestion, aggregation, migrations and dashboard</td><td>FastAPI · PostgreSQL · React</td></tr>
 </table>
@@ -187,12 +187,6 @@ A standard-library Python ETL pipeline for synthetic healthcare encounter events
 **VERIFICATION** &nbsp; CI checks the unit suite and sample end-to-end pipeline. Regression tests cover Decimal rounding, malformed CSV, duplicate headers, surplus fields, invalid dates, and clear input-row diagnostics. All data is fabricated; this is not a clinical or billing system.
 
 [VIEW SOURCE ↗](https://github.com/vankudothuadhinaik/HealthStream-ETL) · [CI RUNS ↗](https://github.com/vankudothuadhinaik/HealthStream-ETL/actions)
-
-### 08 — STOREFORGE
-
-A Python object-storage prototype with PostgreSQL metadata, three-node replicated chunk storage, immutable object versions, durable repair jobs, per-tenant token isolation, a React dashboard, and backup/restore tooling. The Compose nodes are not independent hardware failure domains. Production deployment remains gated on independent tenant-isolation/security review, deployment TLS/firewall/shared rate limiting, off-host recovery drills, and environment-specific benchmarks. See [release-readiness issue #12](https://github.com/vankudothuadhinaik/StoreForge/issues/12).
-
-[VIEW SOURCE ↗](https://github.com/vankudothuadhinaik/StoreForge) · [CI RUNS ↗](https://github.com/vankudothuadhinaik/StoreForge/actions)
 
 ### 09 — AQI PREDICTION
 

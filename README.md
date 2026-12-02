@@ -261,6 +261,7 @@ Selected reliability and security fixes merged into projects I maintain:
 - [Food Delivery App #18](https://github.com/vankudothuadhinaik/Food-Delivery-App/pull/18): resolve order items from trusted menu records and calculate prices server-side.
 - [RepoPilot #50](https://github.com/vankudothuadhinaik/RepoPilot/pull/50): update the optional MCP server for SDK 2.x and add compatibility coverage.
 - [Food Delivery App #31](https://github.com/vankudothuadhinaik/Food-Delivery-App/pull/31): stage the Mongoose 7 to 8 migration, preserve backend tests, and replace a deprecated query option.
+- [Food Delivery App #32](https://github.com/vankudothuadhinaik/Food-Delivery-App/pull/32): update vulnerable semver-compatible dependencies; the backend `npm audit` reports zero advisories.
 - [UPI Offline Mesh #16](https://github.com/vankudothuadhinaik/UPI_Without_Internet/pull/16): correct threat-model claims and document authentication gaps and release gates.
 - [FluxQueue #20](https://github.com/vankudothuadhinaik/FluxQueue/pull/20): bound handler waits and recover jobs from hung handlers.
 - [StoreForge #24](https://github.com/vankudothuadhinaik/StoreForge/pull/24): fence stale repair-worker lease outcomes.

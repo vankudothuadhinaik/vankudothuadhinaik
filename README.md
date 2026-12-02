@@ -239,6 +239,9 @@ Monitoring callback error propagation from `for` loops, with a regression test. 
 **chunklet-py #107 — MERGED**  
 Windows multiprocessing pickling fix and regression tests. · [Review the contribution ↗](https://github.com/speedyk-005/chunklet-py/pull/107)
 
+**jvm-mcp #236 — MERGED**  
+Reject invalid JSON control characters, escapes, leading-zero numbers, and duplicate object keys, with regression and property-based tests. · [Review merged contribution ↗](https://github.com/oscarbol09/jvm-mcp/pull/236)
+
 **jvm-mcp #238 — MERGED**  
 Spring bean discovery failures are reported as errors instead of misleading empty results, with safer diagnostics and regression coverage. · [Review merged contribution ↗](https://github.com/oscarbol09/jvm-mcp/pull/238)
 
@@ -255,7 +258,7 @@ Make virtual-thread inspection opt-in, bound temporary thread-dump size, and tes
 Reduce false-positive framework detection and resolve relative JAR paths against the target JVM working directory on Linux when available. Windows/macOS resolution remains limited. · [Review merged contribution ↗](https://github.com/oscarbol09/jvm-mcp/pull/242)
 
 **ATTRIBUTION NOTE**  
-jvm-mcp #230 belongs to another contributor (Chandu0501) and is merged upstream; it is not listed as your contribution. Your own jvm-mcp PRs #238–#242 are merged; CPython #160714 remains your open proposal. The separate #230 PR is not your contribution.
+jvm-mcp #230 belongs to another contributor (Chandu0501) and is merged upstream; it is not listed as your contribution. Your own jvm-mcp PRs #236 and #238–#242 are merged; CPython #160714 remains your open proposal. The separate #230 PR is not your contribution.
 
 **CPython #160714 — OPEN**  
 `kqueue` interruption-handling proposal and regression test. · [View open proposal ↗](https://github.com/python/cpython/pull/160714)

@@ -259,6 +259,7 @@ jvm-mcp #230 belongs to another contributor (Chandu0501) and is merged upstream;
 Selected reliability and security fixes merged into projects I maintain:
 
 - [Food Delivery App #18](https://github.com/vankudothuadhinaik/Food-Delivery-App/pull/18): resolve order items from trusted menu records and calculate prices server-side.
+- [RepoPilot #50](https://github.com/vankudothuadhinaik/RepoPilot/pull/50): update the optional MCP server for SDK 2.x and add compatibility coverage.
 - [UPI Offline Mesh #16](https://github.com/vankudothuadhinaik/UPI_Without_Internet/pull/16): correct threat-model claims and document authentication gaps and release gates.
 - [FluxQueue #20](https://github.com/vankudothuadhinaik/FluxQueue/pull/20): bound handler waits and recover jobs from hung handlers.
 - [StoreForge #24](https://github.com/vankudothuadhinaik/StoreForge/pull/24): fence stale repair-worker lease outcomes.

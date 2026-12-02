@@ -256,10 +256,13 @@ jvm-mcp #230 belongs to another contributor (Chandu0501) and is merged upstream;
 
 ### PROJECT MAINTENANCE
 
-Alongside upstream contributions, I maintain the security and correctness of my own public projects:
+Selected reliability and security fixes merged into projects I maintain:
 
-- [Food Delivery App #18 — merged](https://github.com/vankudothuadhinaik/Food-Delivery-App/pull/18): validate order items against menu records and calculate prices server-side.
-- [UPI Offline Mesh #16 — merged](https://github.com/vankudothuadhinaik/UPI_Without_Internet/pull/16): correct threat-model claims and document authentication gaps and release gates.
+- [Food Delivery App #18](https://github.com/vankudothuadhinaik/Food-Delivery-App/pull/18): resolve order items from trusted menu records and calculate prices server-side.
+- [UPI Offline Mesh #16](https://github.com/vankudothuadhinaik/UPI_Without_Internet/pull/16): correct threat-model claims and document authentication gaps and release gates.
+- [FluxQueue #20](https://github.com/vankudothuadhinaik/FluxQueue/pull/20): bound handler waits and recover jobs from hung handlers.
+- [StoreForge #24](https://github.com/vankudothuadhinaik/StoreForge/pull/24): fence stale repair-worker lease outcomes.
+- [Uptime Sentinel #19](https://github.com/vankudothuadhinaik/uptime-sentinel/pull/19): bound DNS validation on monitor creation and URL updates.
 
 **CPython #160714 — OPEN**  
 `kqueue` interruption-handling proposal and regression test. · [View open proposal ↗](https://github.com/python/cpython/pull/160714)

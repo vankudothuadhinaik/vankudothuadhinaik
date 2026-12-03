@@ -270,6 +270,9 @@ Selected reliability and security fixes merged into projects I maintain:
 **CPython #160714 — OPEN**  
 `kqueue` interruption-handling proposal and regression test. · [View open proposal ↗](https://github.com/python/cpython/pull/160714)
 
+**jvm-mcp #401 — OPEN**
+Expose separate heap and Metaspace/Class Space ratios when JVM memory pressure is driven by either pool, with CLI and regression-test coverage. · [View open proposal ↗](https://github.com/oscarbol09/jvm-mcp/pull/401)
+
 <sub>Merged contributions and open proposals are intentionally distinguished.</sub>
 
 ## GITHUB ACTIVITY

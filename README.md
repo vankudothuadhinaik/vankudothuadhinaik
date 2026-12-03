@@ -274,7 +274,7 @@ Selected reliability and security fixes merged into projects I maintain:
 Expose separate heap and Metaspace/Class Space ratios when JVM memory pressure is driven by either pool, with CLI and regression-test coverage. · [View open proposal ↗](https://github.com/oscarbol09/jvm-mcp/pull/401)
 
 **jvm-mcp #402 — OPEN**
-Add Windows CI coverage for installer help and architecture checks, plus isolated uninstaller and User PATH cleanup tests. · [View open proposal ↗](https://github.com/oscarbol09/jvm-mcp/pull/402)
+Fix Windows PATH normalization and duplicate entries; add CI tests for installer arguments, architecture checks, and cleanup. · [View open proposal ↗](https://github.com/oscarbol09/jvm-mcp/pull/402)
 
 <sub>Merged contributions and open proposals are intentionally distinguished.</sub>
 

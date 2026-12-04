@@ -6,7 +6,7 @@
 
 Integrated M.Tech candidate in Mathematics & Computing at IIT (ISM) Dhanbad · Expected graduation: May 2027
 
-[PROJECTS](#project-table) · [ENGINEERING PRINCIPLES](#engineering-principles) · [OPEN SOURCE](#open-source) · [CONTACT](#connect)
+[PROJECTS](#project-table) · [ENGINEERING PRINCIPLES](#engineering-principles) · [OPEN SOURCE](#open-source) · [PORTFOLIO](https://vankudothuadhinaik.github.io/vankudothuadhinaik/) · [CONTACT](#connect)
 
 </div>
 
@@ -31,6 +31,8 @@ Integrated M.Tech candidate in Mathematics & Computing at IIT (ISM) Dhanbad · E
 <tr><td><a href="https://github.com/vankudothuadhinaik/HealthStream-ETL">HealthStream ETL</a></td><td>Validated synthetic healthcare ETL with deterministic aggregation and quality reporting</td><td>Python · Standard Library · unittest · GitHub Actions</td></tr>
 <tr><td><a href="https://github.com/vankudothuadhinaik/UPI_Without_Internet">UPI Offline Mesh</a></td><td>Local-only offline-payment simulation with encrypted QR payloads and idempotent settlement; API authentication remains unfinished</td><td>Java · Spring Boot</td></tr>
 <tr><td><a href="https://github.com/vankudothuadhinaik/DataPulse-Analytics">DataPulse Analytics</a></td><td>Event ingestion, aggregation, migrations and dashboard</td><td>FastAPI · PostgreSQL · React</td></tr>
+<tr><td><a href="https://github.com/vankudothuadhinaik/Predicting-the-AQI-of-Indian-Cities-Using-Machine-Learning">Indian City AQI Forecasting</a></td><td>Chronological time-series evaluation against reproducible persistence and training-mean baselines</td><td>Python · pandas · scikit-learn</td></tr>
+<tr><td><a href="https://github.com/vankudothuadhinaik/TodoList-Management-Application">Todo List Manager</a></td><td>Accessible task management with validated browser-local persistence</td><td>React · JavaScript · Jest</td></tr>
 </table>
 
 ---
@@ -190,7 +192,7 @@ A standard-library Python ETL pipeline for synthetic healthcare encounter events
 
 [VIEW SOURCE ↗](https://github.com/vankudothuadhinaik/HealthStream-ETL) · [CI RUNS ↗](https://github.com/vankudothuadhinaik/HealthStream-ETL/actions)
 
-### 09 — AQI PREDICTION
+### 08 — AQI PREDICTION
 
 <img src="https://raw.githubusercontent.com/vankudothuadhinaik/vankudothuadhinaik/main/assets/dashboard-aqi.svg" width="100%" alt="AQI forecasting evaluation chart showing chronological test window and persistence baseline"/>
 
@@ -198,7 +200,7 @@ A time-series forecasting exploration for Indian-city AQI with strict CSV valida
 
 [VIEW SOURCE ↗](https://github.com/vankudothuadhinaik/Predicting-the-AQI-of-Indian-Cities-Using-Machine-Learning) · [BASELINE CI ↗](https://github.com/vankudothuadhinaik/Predicting-the-AQI-of-Indian-Cities-Using-Machine-Learning/actions)
 
-### 10 — TODO LIST MANAGEMENT APPLICATION
+### 09 — TODO LIST MANAGEMENT APPLICATION
 
 <img src="https://raw.githubusercontent.com/vankudothuadhinaik/vankudothuadhinaik/main/assets/dashboard-todo-list.svg" width="100%" alt="Todo List Manager interface showing task entry, filters, completion states, and browser-local persistence"/>
 
@@ -254,7 +256,7 @@ Make virtual-thread inspection opt-in, bound temporary thread-dump size, and tes
 Reduce false-positive framework detection and resolve relative JAR paths against the target JVM working directory on Linux when available. Windows/macOS resolution remains limited. · [Review merged contribution ↗](https://github.com/oscarbol09/jvm-mcp/pull/242)
 
 **ATTRIBUTION NOTE**  
-jvm-mcp #230 belongs to another contributor (Chandu0501) and is merged upstream; it is not listed as your contribution. Your own jvm-mcp PRs #236, #238–#242, #401, and #403 are merged; jvm-mcp #402 and CPython #160714 remain open. The separate #230 PR is not your contribution.
+jvm-mcp #230 belongs to another contributor (Chandu0501) and is merged upstream; it is not listed as your contribution. Your own jvm-mcp PRs #236, #238–#242, and #401–#403 are merged; CPython #160714 remains open. The separate #230 PR is not your contribution.
 
 ### PROJECT MAINTENANCE
 
@@ -273,11 +275,11 @@ Selected reliability and security fixes merged into projects I maintain:
 - [StoreForge #24](https://github.com/vankudothuadhinaik/StoreForge/pull/24): fence stale repair-worker lease outcomes.
 - [Uptime Sentinel #19](https://github.com/vankudothuadhinaik/uptime-sentinel/pull/19): bound DNS validation on monitor creation and URL updates.
 
-**CPython #160714 — OPEN**  
 **mio #2064 — OPEN**  
 Preserve the caller’s timeout when registry changes wake the poll-based selector, with a regression test. · [View open proposal ↗](https://github.com/tokio-rs/mio/pull/2064)
 
-`kqueue` interruption-handling proposal and regression test. · [View open proposal ↗](https://github.com/python/cpython/pull/160714)
+**CPython #160714 — OPEN**
+Propagate `InterruptedError` from `kqueue` waits, with a regression test. · [View open proposal ↗](https://github.com/python/cpython/pull/160714)
 
 **jvm-mcp #401 — MERGED (Dec 3, 2026)**  
 Report Metaspace utilization in JVM memory-pressure output, with CLI and regression-test coverage. · [Review merged contribution ↗](https://github.com/oscarbol09/jvm-mcp/pull/401)
@@ -285,8 +287,8 @@ Report Metaspace utilization in JVM memory-pressure output, with CLI and regress
 **jvm-mcp #403 — MERGED (Dec 3, 2026)**  
 Warn when a JVM runs under Rosetta 2, with regression coverage. · [Review merged contribution ↗](https://github.com/oscarbol09/jvm-mcp/pull/403)
 
-**jvm-mcp #402 — OPEN**
-Fix Windows PATH normalization and duplicate entries; add CI tests for installer arguments, architecture checks, and cleanup. · [View open proposal ↗](https://github.com/oscarbol09/jvm-mcp/pull/402)
+**jvm-mcp #402 — MERGED (Dec 4, 2026)**
+Normalize Windows installer PATH entries and cover arguments, architecture checks, and cleanup. · [Review merged contribution ↗](https://github.com/oscarbol09/jvm-mcp/pull/402)
 
 <sub>Merged contributions and open proposals are intentionally distinguished.</sub>
 
@@ -321,7 +323,7 @@ Fix Windows PATH normalization and duplicate entries; add CI tests for installer
 
 **Backend engineering · Systems programming · Developer tools · Open source**
 
-[EMAIL ME ↗](mailto:22je1052@iitism.ac.in) &nbsp; · &nbsp; [GITHUB ↗](https://github.com/vankudothuadhinaik)
+[PORTFOLIO ↗](https://vankudothuadhinaik.github.io/vankudothuadhinaik/) &nbsp; · &nbsp; [EMAIL ME ↗](mailto:22je1052@iitism.ac.in) &nbsp; · &nbsp; [GITHUB ↗](https://github.com/vankudothuadhinaik)
 
 </div>
 

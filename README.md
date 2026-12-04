@@ -265,6 +265,7 @@ Selected reliability and security fixes merged into projects I maintain:
 - [Food Delivery App #32](https://github.com/vankudothuadhinaik/Food-Delivery-App/pull/32): update vulnerable semver-compatible dependencies; the backend `npm audit` reports zero advisories.
 - [UPI Offline Mesh #16](https://github.com/vankudothuadhinaik/UPI_Without_Internet/pull/16): correct threat-model claims and document authentication gaps and release gates.
 - [FluxQueue #20](https://github.com/vankudothuadhinaik/FluxQueue/pull/20): bound handler waits and recover jobs from hung handlers.
+- [FluxQueue #31](https://github.com/vankudothuadhinaik/FluxQueue/pull/31): constrain an OpenTelemetry API version incompatible with FastAPI telemetry and refresh httpx/pytest-cov; CI, PostgreSQL integration, security, and CodeQL checks passed.
 - [StoreForge #24](https://github.com/vankudothuadhinaik/StoreForge/pull/24): fence stale repair-worker lease outcomes.
 - [Uptime Sentinel #19](https://github.com/vankudothuadhinaik/uptime-sentinel/pull/19): bound DNS validation on monitor creation and URL updates.
 

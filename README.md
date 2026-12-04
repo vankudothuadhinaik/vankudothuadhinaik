@@ -268,6 +268,9 @@ Selected reliability and security fixes merged into projects I maintain:
 - [Uptime Sentinel #19](https://github.com/vankudothuadhinaik/uptime-sentinel/pull/19): bound DNS validation on monitor creation and URL updates.
 
 **CPython #160714 — OPEN**  
+**mio #2064 — OPEN**  
+Preserve the caller’s timeout when registry changes wake the poll-based selector, with a regression test. · [View open proposal ↗](https://github.com/tokio-rs/mio/pull/2064)
+
 `kqueue` interruption-handling proposal and regression test. · [View open proposal ↗](https://github.com/python/cpython/pull/160714)
 
 **jvm-mcp #401 — MERGED (Dec 3, 2026)**  

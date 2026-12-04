@@ -26,7 +26,7 @@ Integrated M.Tech candidate in Mathematics & Computing at IIT (ISM) Dhanbad · E
 <tr><th>Project</th><th>What it demonstrates</th><th>Stack</th></tr>
 <tr><td><a href="https://github.com/vankudothuadhinaik/low-latency-matching-engine">Low-Latency Matching Engine</a></td><td>Price-time order matching, cancellation, bounded event path, benchmark methodology</td><td>C++20 · CMake</td></tr>
 <tr><td><a href="https://github.com/vankudothuadhinaik/RepoPilot">RepoPilot</a></td><td>Local code indexing, evidence-grounded search, API and dashboard</td><td>Python · SQLite · React</td></tr>
-<tr><td><a href="https://github.com/vankudothuadhinaik/FluxQueue">FluxQueue</a></td><td>Durable jobs, leases, idempotency, retries and dead-letter handling</td><td>FastAPI · PostgreSQL</td></tr>
+<tr><td><a href="https://github.com/vankudothuadhinaik/FluxQueue">FluxQueue</a></td><td>Durable jobs, cross-process metrics, leases, idempotency, retries and dead-letter handling</td><td>FastAPI · PostgreSQL</td></tr>
 <tr><td><a href="https://github.com/vankudothuadhinaik/uptime-sentinel">Uptime Sentinel</a></td><td>Scheduled checks, incidents, worker coordination and status pages</td><td>FastAPI · PostgreSQL</td></tr>
 <tr><td><a href="https://github.com/vankudothuadhinaik/HealthStream-ETL">HealthStream ETL</a></td><td>Validated synthetic healthcare ETL with deterministic aggregation and quality reporting</td><td>Python · Standard Library · unittest · GitHub Actions</td></tr>
 <tr><td><a href="https://github.com/vankudothuadhinaik/UPI_Without_Internet">UPI Offline Mesh</a></td><td>Local-only offline-payment simulation with encrypted QR payloads and idempotent settlement; API authentication remains unfinished</td><td>Java · Spring Boot</td></tr>
@@ -130,6 +130,8 @@ A durable job-processing platform built around validated job submission, tenant-
 **STACK** &nbsp; Python · FastAPI · SQLAlchemy · PostgreSQL · Alembic · Docker
 
 **VERIFICATION** &nbsp; Main CI and the documented manual smoke workflow cover database migrations, worker execution, lease/concurrency behavior, API authentication, and container startup. Merged PR [#20](https://github.com/vankudothuadhinaik/FluxQueue/pull/20) bounds handler waiting to 30 seconds by default and limits unresolved handler threads to eight per worker process; a timed-out thread may continue running until it exits, so side-effecting handlers must be idempotent. The PR's lint, formatting, unit/API, PostgreSQL concurrency, dependency-audit, CodeQL, and container checks passed. The free-tier hosted endpoint may sleep and has no production availability guarantee. Treat the demo as a portfolio demonstration, not an uptime commitment.
+
+Merged PR [#32](https://github.com/vankudothuadhinaik/FluxQueue/pull/32) persists queue counters and processing-time summaries in PostgreSQL, so API metrics include work completed by separate worker processes and survive restarts. Counter updates share the job-state transaction; 64 stable shards reduce write contention. CI, PostgreSQL integration, security, CodeQL, and CodeScene checks passed.
 
 [VIEW SOURCE ↗](https://github.com/vankudothuadhinaik/FluxQueue) · [CI RUNS ↗](https://github.com/vankudothuadhinaik/FluxQueue/actions) · [API DEMO ↗](https://fluxqueue-api.onrender.com/docs)
 
@@ -266,6 +268,7 @@ Selected reliability and security fixes merged into projects I maintain:
 - [UPI Offline Mesh #16](https://github.com/vankudothuadhinaik/UPI_Without_Internet/pull/16): correct threat-model claims and document authentication gaps and release gates.
 - [FluxQueue #20](https://github.com/vankudothuadhinaik/FluxQueue/pull/20): bound handler waits and recover jobs from hung handlers.
 - [FluxQueue #31](https://github.com/vankudothuadhinaik/FluxQueue/pull/31): constrain an OpenTelemetry API version incompatible with FastAPI telemetry and refresh httpx/pytest-cov; CI, PostgreSQL integration, security, and CodeQL checks passed.
+- [FluxQueue #32](https://github.com/vankudothuadhinaik/FluxQueue/pull/32): persist queue metrics across API and worker processes with transactionally updated, sharded PostgreSQL counters and duration summaries.
 - [StoreForge #24](https://github.com/vankudothuadhinaik/StoreForge/pull/24): fence stale repair-worker lease outcomes.
 - [Uptime Sentinel #19](https://github.com/vankudothuadhinaik/uptime-sentinel/pull/19): bound DNS validation on monitor creation and URL updates.
 

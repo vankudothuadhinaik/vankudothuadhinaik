@@ -252,7 +252,7 @@ Make virtual-thread inspection opt-in, bound temporary thread-dump size, and tes
 Reduce false-positive framework detection and resolve relative JAR paths against the target JVM working directory on Linux when available. Windows/macOS resolution remains limited. · [Review merged contribution ↗](https://github.com/oscarbol09/jvm-mcp/pull/242)
 
 **ATTRIBUTION NOTE**  
-jvm-mcp #230 belongs to another contributor (Chandu0501) and is merged upstream; it is not listed as your contribution. Your own jvm-mcp PRs #236 and #238–#242 are merged; CPython #160714 remains your open proposal. The separate #230 PR is not your contribution.
+jvm-mcp #230 belongs to another contributor (Chandu0501) and is merged upstream; it is not listed as your contribution. Your own jvm-mcp PRs #236, #238–#242, #401, and #403 are merged; jvm-mcp #402 and CPython #160714 remain open. The separate #230 PR is not your contribution.
 
 ### PROJECT MAINTENANCE
 
@@ -270,8 +270,11 @@ Selected reliability and security fixes merged into projects I maintain:
 **CPython #160714 — OPEN**  
 `kqueue` interruption-handling proposal and regression test. · [View open proposal ↗](https://github.com/python/cpython/pull/160714)
 
-**jvm-mcp #401 — OPEN**
-Expose separate heap and Metaspace/Class Space ratios when JVM memory pressure is driven by either pool, with CLI and regression-test coverage. · [View open proposal ↗](https://github.com/oscarbol09/jvm-mcp/pull/401)
+**jvm-mcp #401 — MERGED (Dec 3, 2026)**  
+Report Metaspace utilization in JVM memory-pressure output, with CLI and regression-test coverage. · [Review merged contribution ↗](https://github.com/oscarbol09/jvm-mcp/pull/401)
+
+**jvm-mcp #403 — MERGED (Dec 3, 2026)**  
+Warn when a JVM runs under Rosetta 2, with regression coverage. · [Review merged contribution ↗](https://github.com/oscarbol09/jvm-mcp/pull/403)
 
 **jvm-mcp #402 — OPEN**
 Fix Windows PATH normalization and duplicate entries; add CI tests for installer arguments, architecture checks, and cleanup. · [View open proposal ↗](https://github.com/oscarbol09/jvm-mcp/pull/402)

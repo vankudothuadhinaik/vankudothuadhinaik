@@ -6,7 +6,7 @@
 
 Integrated M.Tech candidate in Mathematics & Computing at IIT (ISM) Dhanbad · Expected graduation: May 2027
 
-[PROJECTS](#project-table) · [ENGINEERING PRINCIPLES](#engineering-principles) · [OPEN SOURCE](#open-source) · [CONTACT](#connect)
+[PROJECTS](#project-table) · [ENGINEERING PRINCIPLES](#engineering-principles) · [OPEN SOURCE](#open-source) · [PORTFOLIO](https://vankudothuadhinaik.github.io/vankudothuadhinaik/) · [CONTACT](#connect)
 
 </div>
 
@@ -24,13 +24,15 @@ Integrated M.Tech candidate in Mathematics & Computing at IIT (ISM) Dhanbad · E
 
 <table>
 <tr><th>Project</th><th>What it demonstrates</th><th>Stack</th></tr>
-<tr><td><a href="https://github.com/vankudothuadhinaik/low-latency-matching-engine">Low-Latency Matching Engine</a></td><td>Price-time order matching, cancellation, bounded event path, benchmark methodology</td><td>C++20 · CMake</td></tr>
 <tr><td><a href="https://github.com/vankudothuadhinaik/RepoPilot">RepoPilot</a></td><td>Local code indexing, evidence-grounded search, API and dashboard</td><td>Python · SQLite · React</td></tr>
 <tr><td><a href="https://github.com/vankudothuadhinaik/FluxQueue">FluxQueue</a></td><td>Durable jobs, cross-process metrics, leases, idempotency, retries and dead-letter handling</td><td>FastAPI · PostgreSQL</td></tr>
+<tr><td><a href="https://github.com/vankudothuadhinaik/low-latency-matching-engine">Low-Latency Matching Engine</a></td><td>Price-time order matching, cancellation, bounded event path, benchmark methodology</td><td>C++20 · CMake</td></tr>
 <tr><td><a href="https://github.com/vankudothuadhinaik/uptime-sentinel">Uptime Sentinel</a></td><td>Scheduled checks, incidents, worker coordination and status pages</td><td>FastAPI · PostgreSQL</td></tr>
 <tr><td><a href="https://github.com/vankudothuadhinaik/HealthStream-ETL">HealthStream ETL</a></td><td>Validated synthetic healthcare ETL with deterministic aggregation and quality reporting</td><td>Python · Standard Library · unittest · GitHub Actions</td></tr>
 <tr><td><a href="https://github.com/vankudothuadhinaik/UPI_Without_Internet">UPI Offline Mesh</a></td><td>Local-only offline-payment simulation with encrypted QR payloads and idempotent settlement; API authentication remains unfinished</td><td>Java · Spring Boot</td></tr>
 <tr><td><a href="https://github.com/vankudothuadhinaik/DataPulse-Analytics">DataPulse Analytics</a></td><td>Event ingestion, aggregation, migrations and dashboard</td><td>FastAPI · PostgreSQL · React</td></tr>
+<tr><td><a href="https://github.com/vankudothuadhinaik/Predicting-the-AQI-of-Indian-Cities-Using-Machine-Learning">Indian City AQI Forecasting</a></td><td>Chronological time-series evaluation against reproducible persistence and training-mean baselines</td><td>Python · pandas · scikit-learn</td></tr>
+<tr><td><a href="https://github.com/vankudothuadhinaik/TodoList-Management-Application">Todo List Manager</a></td><td>Accessible task management with validated browser-local persistence</td><td>React · JavaScript · Jest</td></tr>
 </table>
 
 ---
@@ -190,7 +192,7 @@ A standard-library Python ETL pipeline for synthetic healthcare encounter events
 
 [VIEW SOURCE ↗](https://github.com/vankudothuadhinaik/HealthStream-ETL) · [CI RUNS ↗](https://github.com/vankudothuadhinaik/HealthStream-ETL/actions)
 
-### 09 — AQI PREDICTION
+### 08 — AQI PREDICTION
 
 <img src="https://raw.githubusercontent.com/vankudothuadhinaik/vankudothuadhinaik/main/assets/dashboard-aqi.svg" width="100%" alt="AQI forecasting evaluation chart showing chronological test window and persistence baseline"/>
 
@@ -198,7 +200,7 @@ A time-series forecasting exploration for Indian-city AQI with strict CSV valida
 
 [VIEW SOURCE ↗](https://github.com/vankudothuadhinaik/Predicting-the-AQI-of-Indian-Cities-Using-Machine-Learning) · [BASELINE CI ↗](https://github.com/vankudothuadhinaik/Predicting-the-AQI-of-Indian-Cities-Using-Machine-Learning/actions)
 
-### 10 — TODO LIST MANAGEMENT APPLICATION
+### 09 — TODO LIST MANAGEMENT APPLICATION
 
 <img src="https://raw.githubusercontent.com/vankudothuadhinaik/vankudothuadhinaik/main/assets/dashboard-todo-list.svg" width="100%" alt="Todo List Manager interface showing task entry, filters, completion states, and browser-local persistence"/>
 
@@ -232,6 +234,10 @@ Free-threaded garbage-collector traversal fix and regression coverage. · [Revie
 **CPython #160703 — CLOSED · NOT MERGED**  
 Monitoring callback error propagation from `for` loops, with a regression test. Tier-2 runtime coverage was not demonstrated in the available build; the proposal was closed without merge. · [View contribution ↗](https://github.com/python/cpython/pull/160703)
 
+**CPython #163082 — CLOSED · NOT MERGED**
+
+Clamp correlation coefficients to the valid range, with regression coverage. · [View contribution ↗](https://github.com/python/cpython/pull/163082)
+
 **chunklet-py #107 — MERGED**  
 Windows multiprocessing pickling fix and regression tests. · [Review the contribution ↗](https://github.com/speedyk-005/chunklet-py/pull/107)
 
@@ -253,31 +259,41 @@ Make virtual-thread inspection opt-in, bound temporary thread-dump size, and tes
 **jvm-mcp #242 — MERGED**  
 Reduce false-positive framework detection and resolve relative JAR paths against the target JVM working directory on Linux when available. Windows/macOS resolution remains limited. · [Review merged contribution ↗](https://github.com/oscarbol09/jvm-mcp/pull/242)
 
+### OPEN UPSTREAM PROPOSALS
+
+**speedate #115 — OPEN**
+
+Preserve timezone offset seconds in parsing and formatting, with boundary and round-trip coverage. CI checks pass; Codecov reports one partially covered changed line. · [View proposal ↗](https://github.com/pydantic/speedate/pull/115)
+
+**pytest #15536 — OPEN · CI FOLLOW-UP NEEDED**
+
+Size assertion comparison summaries to the terminal width. The current checks fail in two Ubuntu/Python 3.10 plugin jobs when the PDB postmortem session times out. · [View proposal ↗](https://github.com/pytest-dev/pytest/pull/15536)
+
+**mio #2064 — OPEN**
+
+Preserve the caller’s timeout when registry changes wake the poll-based selector, with a regression test. · [View proposal ↗](https://github.com/tokio-rs/mio/pull/2064)
+
+**CPython #160714 — OPEN · MAINTAINER ACKNOWLEDGMENT**
+
+Propagate `InterruptedError` from `kqueue` waits, with a regression test. A maintainer reported a passing local test run; the PR remains open. · [View proposal ↗](https://github.com/python/cpython/pull/160714)
+
 **ATTRIBUTION NOTE**  
-jvm-mcp #230 belongs to another contributor (Chandu0501) and is merged upstream; it is not listed as your contribution. Your own jvm-mcp PRs #236, #238–#242, #401, and #403 are merged; jvm-mcp #402 and CPython #160714 remain open. The separate #230 PR is not your contribution.
+jvm-mcp #230 belongs to another contributor (Chandu0501) and is merged upstream; it is not listed as your contribution. Your own jvm-mcp PRs #236, #238–#242, and #401–#403 are merged; CPython #160714 remains open. The separate #230 PR is not your contribution.
 
 ### PROJECT MAINTENANCE
 
 Selected reliability and security fixes merged into projects I maintain:
 
-- [Food Delivery App #18](https://github.com/vankudothuadhinaik/Food-Delivery-App/pull/18): resolve order items from trusted menu records and calculate prices server-side.
 - [RepoPilot #50](https://github.com/vankudothuadhinaik/RepoPilot/pull/50): update the optional MCP server for SDK 2.x and add compatibility coverage.
 - [RepoPilot #60](https://github.com/vankudothuadhinaik/RepoPilot/pull/60): reject evaluation citations that escape pinned source roots through symlinks, and constrain an incompatible OpenTelemetry API release; CI passed on Python 3.11 and 3.12.
 - [RepoPilot #62](https://github.com/vankudothuadhinaik/RepoPilot/pull/62): separate system policy from untrusted repository evidence in provider prompts and fail closed on a narrow set of explicit instruction-override patterns; tests cover the guard, and docs describe its limits.
-- [Food Delivery App #31](https://github.com/vankudothuadhinaik/Food-Delivery-App/pull/31): stage the Mongoose 7 to 8 migration, preserve backend tests, and replace a deprecated query option.
-- [Food Delivery App #32](https://github.com/vankudothuadhinaik/Food-Delivery-App/pull/32): update vulnerable semver-compatible dependencies; the backend `npm audit` reports zero advisories.
 - [UPI Offline Mesh #16](https://github.com/vankudothuadhinaik/UPI_Without_Internet/pull/16): correct threat-model claims and document authentication gaps and release gates.
 - [FluxQueue #20](https://github.com/vankudothuadhinaik/FluxQueue/pull/20): bound handler waits and recover jobs from hung handlers.
 - [FluxQueue #31](https://github.com/vankudothuadhinaik/FluxQueue/pull/31): constrain an OpenTelemetry API version incompatible with FastAPI telemetry and refresh httpx/pytest-cov; CI, PostgreSQL integration, security, and CodeQL checks passed.
 - [FluxQueue #32](https://github.com/vankudothuadhinaik/FluxQueue/pull/32): persist queue metrics across API and worker processes with transactionally updated, sharded PostgreSQL counters and duration summaries.
+- [FluxQueue #34](https://github.com/vankudothuadhinaik/FluxQueue/pull/34): configure a bounded SQLite busy timeout for local concurrent writes, preserve PostgreSQL TLS options, and document a reproducible local enqueue comparison. CI, PostgreSQL integration, security, CodeQL, and changed-line coverage passed.
 - [StoreForge #24](https://github.com/vankudothuadhinaik/StoreForge/pull/24): fence stale repair-worker lease outcomes.
 - [Uptime Sentinel #19](https://github.com/vankudothuadhinaik/uptime-sentinel/pull/19): bound DNS validation on monitor creation and URL updates.
-
-**CPython #160714 — OPEN**  
-**mio #2064 — OPEN**  
-Preserve the caller’s timeout when registry changes wake the poll-based selector, with a regression test. · [View open proposal ↗](https://github.com/tokio-rs/mio/pull/2064)
-
-`kqueue` interruption-handling proposal and regression test. · [View open proposal ↗](https://github.com/python/cpython/pull/160714)
 
 **jvm-mcp #401 — MERGED (Dec 3, 2026)**  
 Report Metaspace utilization in JVM memory-pressure output, with CLI and regression-test coverage. · [Review merged contribution ↗](https://github.com/oscarbol09/jvm-mcp/pull/401)
@@ -285,8 +301,8 @@ Report Metaspace utilization in JVM memory-pressure output, with CLI and regress
 **jvm-mcp #403 — MERGED (Dec 3, 2026)**  
 Warn when a JVM runs under Rosetta 2, with regression coverage. · [Review merged contribution ↗](https://github.com/oscarbol09/jvm-mcp/pull/403)
 
-**jvm-mcp #402 — OPEN**
-Fix Windows PATH normalization and duplicate entries; add CI tests for installer arguments, architecture checks, and cleanup. · [View open proposal ↗](https://github.com/oscarbol09/jvm-mcp/pull/402)
+**jvm-mcp #402 — MERGED (Dec 4, 2026)**
+Normalize Windows installer PATH entries and cover arguments, architecture checks, and cleanup. · [Review merged contribution ↗](https://github.com/oscarbol09/jvm-mcp/pull/402)
 
 <sub>Merged contributions and open proposals are intentionally distinguished.</sub>
 
@@ -321,7 +337,7 @@ Fix Windows PATH normalization and duplicate entries; add CI tests for installer
 
 **Backend engineering · Systems programming · Developer tools · Open source**
 
-[EMAIL ME ↗](mailto:22je1052@iitism.ac.in) &nbsp; · &nbsp; [GITHUB ↗](https://github.com/vankudothuadhinaik)
+[PORTFOLIO ↗](https://vankudothuadhinaik.github.io/vankudothuadhinaik/) &nbsp; · &nbsp; [EMAIL ME ↗](mailto:22je1052@iitism.ac.in) &nbsp; · &nbsp; [GITHUB ↗](https://github.com/vankudothuadhinaik)
 
 </div>
 

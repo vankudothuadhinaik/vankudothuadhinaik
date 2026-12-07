@@ -291,6 +291,7 @@ Selected reliability and security fixes merged into projects I maintain:
 - [FluxQueue #20](https://github.com/vankudothuadhinaik/FluxQueue/pull/20): bound handler waits and recover jobs from hung handlers.
 - [FluxQueue #31](https://github.com/vankudothuadhinaik/FluxQueue/pull/31): constrain an OpenTelemetry API version incompatible with FastAPI telemetry and refresh httpx/pytest-cov; CI, PostgreSQL integration, security, and CodeQL checks passed.
 - [FluxQueue #32](https://github.com/vankudothuadhinaik/FluxQueue/pull/32): persist queue metrics across API and worker processes with transactionally updated, sharded PostgreSQL counters and duration summaries.
+- [FluxQueue #34](https://github.com/vankudothuadhinaik/FluxQueue/pull/34): configure a bounded SQLite busy timeout for local concurrent writes, preserve PostgreSQL TLS options, and document a reproducible local enqueue comparison. CI, PostgreSQL integration, security, CodeQL, and changed-line coverage passed.
 - [StoreForge #24](https://github.com/vankudothuadhinaik/StoreForge/pull/24): fence stale repair-worker lease outcomes.
 - [Uptime Sentinel #19](https://github.com/vankudothuadhinaik/uptime-sentinel/pull/19): bound DNS validation on monitor creation and URL updates.
 

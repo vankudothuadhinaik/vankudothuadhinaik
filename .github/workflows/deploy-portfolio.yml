@@ -35,10 +35,11 @@ jobs:
           grep -q 'id="menuBtn" type="button"' site/index.html
           grep -q 'aria-expanded="false" aria-controls="navlinks"' site/index.html
           grep -q "document.addEventListener('keydown'" site/index.html
-          grep -q 'style.colorScheme=dark' site/index.html
           grep -q 'portfolio-architecture.svg' site/index.html
           python3 -c "from pathlib import Path; import json, re; s=Path('site/index.html').read_text(); m=re.search(r'<script type=\"application/ld\\+json\">([\\s\\S]*?)</script>', s); assert m, 'JSON-LD missing'; d=json.loads(m.group(1)); assert d.get('@type') == 'Person' and d.get('name') == 'Adhi Naik', 'JSON-LD profile invalid'"
           test -s site/assets/portfolio-architecture.svg
+          test -s site/assets/aws-lakehouse-architecture.svg
+          test -s site/assets/event-window-engine.svg
           python3 -c "from pathlib import Path; import re; s=Path('site/index.html').read_text(); m=re.search(r'<script>([\\s\\S]*?)</script>', s); assert m, 'inline script missing'; Path('/tmp/portfolio-inline.js').write_text(m.group(1))"
           node --check /tmp/portfolio-inline.js
           python3 - <<'PY'
@@ -54,8 +55,13 @@ jobs:
           assert not re.search(r"<a\b[^>]*target=['\"]_blank['\"](?![^>]*\brel=)", html), "External new-tab links must declare rel"
           buttons = re.findall(r"<button\b[^>]*>", html)
           assert buttons and all(re.search(r"\btype=['\"]button['\"]", button) for button in buttons), "Every button must declare type=button"
-          details = re.findall(r"<details\b[^>]*>([\s\S]*?)</details>", html)
-          assert len(details) >= 4 and all(re.search(r"<summary\b", item) for item in details), "Project detail disclosures need summaries"
+          project_cards = re.findall(r"<article class=['\"]project(?: featured)?['\"]", html)
+          catalog_cards = re.findall(r"<article class=['\"]mini-project['\"]", html)
+          assert len(project_cards) == 5 and len(catalog_cards) == 6, "Expected five featured projects and six catalog projects"
+          assert '11</strong><span>Merged upstream</span>' in html, "Merged contribution count missing"
+          assert '4</strong><span>Open for review</span>' in html, "Open contribution count missing"
+          local_images = re.findall(r'<img\b[^>]*src=[\'\"](\./assets/[^\'\"]+)', html)
+          assert local_images and all((Path('site') / source.removeprefix('./')).is_file() for source in local_images), "A local project visual is missing"
           from html.parser import HTMLParser
 
           class Audit(HTMLParser):
@@ -86,7 +92,7 @@ jobs:
           assert all(ref in known_ids for ref in audit.fragments), "Broken internal fragment link"
           assert all(ref in known_ids for ref in audit.aria_refs), "Broken ARIA ID reference"
           assert not audit.unsafe_external, f"Unsafe target=_blank links: {audit.unsafe_external}"
-          print(f"Portfolio checks passed: {len(images)} images, {len(buttons)} buttons, {len(details)} disclosures")
+          print(f"Portfolio checks passed: {len(images)} images, {len(project_cards) + len(catalog_cards)} project cards, {len(buttons)} buttons")
           PY
       - name: Configure Pages
         uses: actions/configure-pages@v5

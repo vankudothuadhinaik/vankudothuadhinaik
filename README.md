@@ -185,7 +185,7 @@ A Python-first cloud data engineering demo that validates synthetic versioned or
 
 **STACK** &nbsp; Python · PySpark · AWS Glue 6 · S3 · Apache Iceberg v2 · Glue Catalog · Athena · Terraform
 
-**SCOPE &amp; VERIFICATION** &nbsp; This is a full-snapshot replay demo, not an incremental CDC or production lakehouse. CI [passes](https://github.com/vankudothuadhinaik/aws-lakehouse-pipeline/actions/runs/48396310899) Python lint, Terraform validation, and a local PySpark runtime check (5 unique events, 3 current orders, 2 quarantined rows). The check stubs Iceberg catalog writes; the project has not been deployed to AWS.
+**SCOPE &amp; VERIFICATION** &nbsp; This is a full-snapshot replay demo, not an incremental CDC or production lakehouse. CI [passes](https://github.com/vankudothuadhinaik/aws-lakehouse-pipeline/actions/runs/48396774069) Python lint, Terraform validation, and a local PySpark runtime check (5 unique events, 3 current orders, 2 quarantined rows). The check stubs Iceberg catalog writes; the project has not been deployed to AWS.
 
 [VIEW SOURCE ↗](https://github.com/vankudothuadhinaik/aws-lakehouse-pipeline) · [CI RUNS ↗](https://github.com/vankudothuadhinaik/aws-lakehouse-pipeline/actions) · [DEPLOYMENT &amp; COST NOTES ↗](https://github.com/vankudothuadhinaik/aws-lakehouse-pipeline#deploy-the-aws-demo)
 

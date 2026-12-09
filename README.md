@@ -26,13 +26,10 @@ Integrated M.Tech candidate in Mathematics & Computing at IIT (ISM) Dhanbad · E
 <tr><th>Project</th><th>What it demonstrates</th><th>Stack</th></tr>
 <tr><td><a href="https://github.com/vankudothuadhinaik/RepoPilot">RepoPilot</a></td><td>Local code indexing, evidence-grounded search, API and dashboard</td><td>Python · SQLite · React</td></tr>
 <tr><td><a href="https://github.com/vankudothuadhinaik/FluxQueue">FluxQueue</a></td><td>Durable jobs, cross-process metrics, leases, idempotency, retries and dead-letter handling</td><td>FastAPI · PostgreSQL</td></tr>
-<tr><td><a href="https://github.com/vankudothuadhinaik/low-latency-matching-engine">Low-Latency Matching Engine</a></td><td>Price-time order matching, cancellation, bounded event path, benchmark methodology</td><td>C++20 · CMake</td></tr>
-<tr><td><a href="https://github.com/vankudothuadhinaik/uptime-sentinel">Uptime Sentinel</a></td><td>Scheduled checks, incidents, worker coordination and status pages</td><td>FastAPI · PostgreSQL</td></tr>
-<tr><td><a href="https://github.com/vankudothuadhinaik/HealthStream-ETL">HealthStream ETL</a></td><td>Validated synthetic healthcare ETL with deterministic aggregation and quality reporting</td><td>Python · Standard Library · unittest · GitHub Actions</td></tr>
-<tr><td><a href="https://github.com/vankudothuadhinaik/UPI_Without_Internet">UPI Offline Mesh</a></td><td>Local-only offline-payment simulation with encrypted QR payloads and idempotent settlement; API authentication remains unfinished</td><td>Java · Spring Boot</td></tr>
 <tr><td><a href="https://github.com/vankudothuadhinaik/DataPulse-Analytics">DataPulse Analytics</a></td><td>Event ingestion, aggregation, migrations and dashboard</td><td>FastAPI · PostgreSQL · React</td></tr>
+<tr><td><a href="https://github.com/vankudothuadhinaik/HealthStream-ETL">HealthStream ETL</a></td><td>Validated synthetic healthcare ETL with deterministic aggregation and quality reporting</td><td>Python · Standard Library · unittest · GitHub Actions</td></tr>
+<tr><td><a href="https://github.com/vankudothuadhinaik/uptime-sentinel">Uptime Sentinel</a></td><td>Scheduled checks, incidents, worker coordination and status pages</td><td>FastAPI · PostgreSQL</td></tr>
 <tr><td><a href="https://github.com/vankudothuadhinaik/Predicting-the-AQI-of-Indian-Cities-Using-Machine-Learning">Indian City AQI Forecasting</a></td><td>Chronological time-series evaluation against reproducible persistence and training-mean baselines</td><td>Python · pandas · scikit-learn</td></tr>
-<tr><td><a href="https://github.com/vankudothuadhinaik/TodoList-Management-Application">Todo List Manager</a></td><td>Accessible task management with validated browser-local persistence</td><td>React · JavaScript · Jest</td></tr>
 </table>
 
 ---
@@ -161,7 +158,7 @@ An offline-payment prototype exploring encrypted QR payloads, AES-GCM authentica
 
 **STACK** &nbsp; Java 17 · Spring Boot · Cryptography · PostgreSQL · Flyway
 
-**SCOPE &amp; VERIFICATION** &nbsp; The repository implements a backend settlement gateway, QR payment simulation, and server-side store-and-forward/mesh simulation. Native Bluetooth LE/Wi-Fi Direct transport, a native Android client, and real payment rails are not implemented. The current REST API lacks user authentication, authorization, and authenticated bridge identity; the project is restricted to isolated local/test use and must not be exposed publicly. Remediation is tracked in [security issue #15](https://github.com/vankudothuadhinaik/UPI_Without_Internet/issues/15). Java CI includes persistence and production-profile tests; these validate a prototype, not production payment security.
+**SCOPE &amp; VERIFICATION** &nbsp; The repository implements a backend settlement gateway, QR payment simulation, and server-side store-and-forward/mesh simulation. Operator routes use a configured demo key; bridge ingestion uses per-node HMAC credentials, timestamps, and Redis-backed replay checks. These controls do not provide end-user identity, per-account authorization, secure device enrollment, or independent security assurance. Native Bluetooth LE/Wi-Fi Direct transport, a native Android client, and real payment rails are not implemented. Keep the prototype isolated to local/test use; do not expose it publicly or use it for real payments. Remaining release gates are tracked in [security issue #15](https://github.com/vankudothuadhinaik/UPI_Without_Internet/issues/15). Java CI covers persistence and production-profile behavior, not production payment security.
 
 [VIEW SOURCE ↗](https://github.com/vankudothuadhinaik/UPI_Without_Internet) · [CI RUNS ↗](https://github.com/vankudothuadhinaik/UPI_Without_Internet/actions) · [DEMO VIDEO ↗](https://youtu.be/_jcLwtK2IOU)
 
@@ -278,7 +275,7 @@ Preserve the caller’s timeout when registry changes wake the poll-based select
 Propagate `InterruptedError` from `kqueue` waits, with a regression test. A maintainer reported a passing local test run; the PR remains open. · [View proposal ↗](https://github.com/python/cpython/pull/160714)
 
 **ATTRIBUTION NOTE**  
-jvm-mcp #230 belongs to another contributor (Chandu0501) and is merged upstream; it is not listed as your contribution. Your own jvm-mcp PRs #236, #238–#242, and #401–#403 are merged; CPython #160714 remains open. The separate #230 PR is not your contribution.
+jvm-mcp #230 belongs to another contributor (Chandu0501) and is merged upstream; it is not listed as your contribution. Your own jvm-mcp PRs #236, #238–#242, and #401–#403 are merged. The four open upstream proposals listed above are CPython #160714, speedate #115, pytest #15536, and mio #2064. The separate #230 PR is not your contribution.
 
 ### PROJECT MAINTENANCE
 
@@ -288,6 +285,7 @@ Selected reliability and security fixes merged into projects I maintain:
 - [RepoPilot #60](https://github.com/vankudothuadhinaik/RepoPilot/pull/60): reject evaluation citations that escape pinned source roots through symlinks, and constrain an incompatible OpenTelemetry API release; CI passed on Python 3.11 and 3.12.
 - [RepoPilot #62](https://github.com/vankudothuadhinaik/RepoPilot/pull/62): separate system policy from untrusted repository evidence in provider prompts and fail closed on a narrow set of explicit instruction-override patterns; tests cover the guard, and docs describe its limits.
 - [UPI Offline Mesh #16](https://github.com/vankudothuadhinaik/UPI_Without_Internet/pull/16): correct threat-model claims and document authentication gaps and release gates.
+- [UPI Offline Mesh #17](https://github.com/vankudothuadhinaik/UPI_Without_Internet/pull/17): add operator-key protection for demo operations and per-node HMAC authentication with replay checks for bridge ingestion; end-user identity and account authorization remain out of scope.
 - [FluxQueue #20](https://github.com/vankudothuadhinaik/FluxQueue/pull/20): bound handler waits and recover jobs from hung handlers.
 - [FluxQueue #31](https://github.com/vankudothuadhinaik/FluxQueue/pull/31): constrain an OpenTelemetry API version incompatible with FastAPI telemetry and refresh httpx/pytest-cov; CI, PostgreSQL integration, security, and CodeQL checks passed.
 - [FluxQueue #32](https://github.com/vankudothuadhinaik/FluxQueue/pull/32): persist queue metrics across API and worker processes with transactionally updated, sharded PostgreSQL counters and duration summaries.

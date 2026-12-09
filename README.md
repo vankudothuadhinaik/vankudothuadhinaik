@@ -25,6 +25,7 @@ Integrated M.Tech candidate in Mathematics & Computing at IIT (ISM) Dhanbad · E
 <table>
 <tr><th>Project</th><th>What it demonstrates</th><th>Stack</th></tr>
 <tr><td><a href="https://github.com/vankudothuadhinaik/RepoPilot">RepoPilot</a></td><td>Local code indexing, evidence-grounded search, API and dashboard</td><td>Python · SQLite · React</td></tr>
+<tr><td><a href="https://github.com/vankudothuadhinaik/aws-lakehouse-pipeline">AWS Iceberg Lakehouse</a></td><td>Versioned event validation, quarantine, reproducible full rebuilds, and queryable Iceberg tables</td><td>Python · PySpark · AWS Glue · Iceberg · Terraform</td></tr>
 <tr><td><a href="https://github.com/vankudothuadhinaik/FluxQueue">FluxQueue</a></td><td>Durable jobs, cross-process metrics, leases, idempotency, retries and dead-letter handling</td><td>FastAPI · PostgreSQL</td></tr>
 <tr><td><a href="https://github.com/vankudothuadhinaik/DataPulse-Analytics">DataPulse Analytics</a></td><td>Event ingestion, aggregation, migrations and dashboard</td><td>FastAPI · PostgreSQL · React</td></tr>
 <tr><td><a href="https://github.com/vankudothuadhinaik/HealthStream-ETL">HealthStream ETL</a></td><td>Validated synthetic healthcare ETL with deterministic aggregation and quality reporting</td><td>Python · Standard Library · unittest · GitHub Actions</td></tr>
@@ -90,7 +91,7 @@ Benchmark real workloads, record environment and compiler settings, inspect dist
 
 ## PROJECT DEEP DIVES
 
-<sub>SYSTEMS · DEVELOPER TOOLS · JOB PROCESSING · RELIABILITY · PAYMENTS · ANALYTICS</sub>
+<sub>SYSTEMS · DEVELOPER TOOLS · JOB PROCESSING · RELIABILITY · CLOUD DATA · PAYMENTS</sub>
 
 ### 01 — LOW-LATENCY MATCHING ENGINE
 
@@ -176,10 +177,22 @@ A portfolio-scale event analytics demo: validated event ingestion, SQLAlchemy pe
 
 [VIEW SOURCE ↗](https://github.com/vankudothuadhinaik/DataPulse-Analytics) · [CI RUNS ↗](https://github.com/vankudothuadhinaik/DataPulse-Analytics/actions)
 
+### 07 — AWS ICEBERG LAKEHOUSE
+
+<img src="https://raw.githubusercontent.com/vankudothuadhinaik/aws-lakehouse-pipeline/main/docs/architecture.svg" width="100%" alt="AWS Glue batch pipeline from raw JSONL to Iceberg tables, quarantine, Glue Catalog, and Athena"/>
+
+A Python-first cloud data engineering demo that validates synthetic versioned order events, quarantines invalid records and conflicting event IDs, deduplicates exact repeats, and rebuilds Iceberg v2 event-history, current-order, and quality-report tables in AWS Glue.
+
+**STACK** &nbsp; Python · PySpark · AWS Glue 6 · S3 · Apache Iceberg v2 · Glue Catalog · Athena · Terraform
+
+**SCOPE &amp; VERIFICATION** &nbsp; This is a full-snapshot replay demo, not an incremental CDC or production lakehouse. Main CI [passed](https://github.com/vankudothuadhinaik/aws-lakehouse-pipeline/actions/runs/48385868312) Python lint and Terraform format/validation. It has not been deployed to AWS; no cloud runtime or cost claim is made.
+
+[VIEW SOURCE ↗](https://github.com/vankudothuadhinaik/aws-lakehouse-pipeline) · [CI RUNS ↗](https://github.com/vankudothuadhinaik/aws-lakehouse-pipeline/actions) · [DEPLOYMENT &amp; COST NOTES ↗](https://github.com/vankudothuadhinaik/aws-lakehouse-pipeline#deploy-the-aws-demo)
+
 <details>
 <summary><strong>MORE BUILDS — ETL · TIME SERIES · FRONTEND</strong></summary>
 
-### 07 — HEALTHSTREAM ETL
+### 08 — HEALTHSTREAM ETL
 
 <img src="https://raw.githubusercontent.com/vankudothuadhinaik/vankudothuadhinaik/main/assets/dashboard-healthstream.svg" width="100%" alt="HealthStream ETL pipeline for validating, normalizing, deduplicating, and reporting synthetic encounter data"/>
 
@@ -189,7 +202,7 @@ A standard-library Python ETL pipeline for synthetic healthcare encounter events
 
 [VIEW SOURCE ↗](https://github.com/vankudothuadhinaik/HealthStream-ETL) · [CI RUNS ↗](https://github.com/vankudothuadhinaik/HealthStream-ETL/actions)
 
-### 08 — AQI PREDICTION
+### 09 — AQI PREDICTION
 
 <img src="https://raw.githubusercontent.com/vankudothuadhinaik/vankudothuadhinaik/main/assets/dashboard-aqi.svg" width="100%" alt="AQI forecasting evaluation chart showing chronological test window and persistence baseline"/>
 
@@ -197,7 +210,7 @@ A time-series forecasting exploration for Indian-city AQI with strict CSV valida
 
 [VIEW SOURCE ↗](https://github.com/vankudothuadhinaik/Predicting-the-AQI-of-Indian-Cities-Using-Machine-Learning) · [BASELINE CI ↗](https://github.com/vankudothuadhinaik/Predicting-the-AQI-of-Indian-Cities-Using-Machine-Learning/actions)
 
-### 09 — TODO LIST MANAGEMENT APPLICATION
+### 10 — TODO LIST MANAGEMENT APPLICATION
 
 <img src="https://raw.githubusercontent.com/vankudothuadhinaik/vankudothuadhinaik/main/assets/dashboard-todo-list.svg" width="100%" alt="Todo List Manager interface showing task entry, filters, completion states, and browser-local persistence"/>
 

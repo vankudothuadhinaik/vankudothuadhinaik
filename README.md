@@ -26,6 +26,7 @@ Integrated M.Tech candidate in Mathematics & Computing at IIT (ISM) Dhanbad · E
 <tr><th>Project</th><th>What it demonstrates</th><th>Stack</th></tr>
 <tr><td><a href="https://github.com/vankudothuadhinaik/RepoPilot">RepoPilot</a></td><td>Local code indexing, evidence-grounded search, API and dashboard</td><td>Python · SQLite · React</td></tr>
 <tr><td><a href="https://github.com/vankudothuadhinaik/aws-lakehouse-pipeline">AWS Iceberg Lakehouse</a></td><td>Versioned event validation, quarantine, reproducible full rebuilds, and queryable Iceberg tables</td><td>Python · PySpark · AWS Glue · Iceberg · Terraform</td></tr>
+<tr><td><a href="https://github.com/vankudothuadhinaik/event-window-engine">Event Window Engine</a></td><td>Event-time tumbling windows, watermarks, late data, and checkpoint recovery</td><td>Python · Standard Library</td></tr>
 <tr><td><a href="https://github.com/vankudothuadhinaik/FluxQueue">FluxQueue</a></td><td>Durable jobs, cross-process metrics, leases, idempotency, retries and dead-letter handling</td><td>FastAPI · PostgreSQL</td></tr>
 <tr><td><a href="https://github.com/vankudothuadhinaik/DataPulse-Analytics">DataPulse Analytics</a></td><td>Event ingestion, aggregation, migrations and dashboard</td><td>FastAPI · PostgreSQL · React</td></tr>
 <tr><td><a href="https://github.com/vankudothuadhinaik/HealthStream-ETL">HealthStream ETL</a></td><td>Validated synthetic healthcare ETL with deterministic aggregation and quality reporting</td><td>Python · Standard Library · unittest · GitHub Actions</td></tr>
@@ -189,10 +190,24 @@ A Python-first cloud data engineering demo that validates synthetic versioned or
 
 [VIEW SOURCE ↗](https://github.com/vankudothuadhinaik/aws-lakehouse-pipeline) · [CI RUNS ↗](https://github.com/vankudothuadhinaik/aws-lakehouse-pipeline/actions) · [DEPLOYMENT &amp; COST NOTES ↗](https://github.com/vankudothuadhinaik/aws-lakehouse-pipeline#deploy-the-aws-demo)
 
+---
+
+### 08 — EVENT WINDOW ENGINE
+
+A dependency-free Python stream-processing prototype for keyed event-time windows, watermark advancement, bounded lateness, duplicate handling, and atomic checkpoint/resume from a local JSONL file.
+
+**STACK** &nbsp; Python 3.11+ · Standard Library · unittest · GitHub Actions
+
+**VERIFICATION** &nbsp; CI [passes](https://github.com/vankudothuadhinaik/event-window-engine/actions/runs/48407609763) Ruff lint/format checks and seven tests, including an end-to-end stop-and-resume CLI run. The checkpoint and outputs are local-file only; the project makes no distributed or production-durability claim.
+
+[VIEW SOURCE ↗](https://github.com/vankudothuadhinaik/event-window-engine) · [CI &amp; TESTS ↗](https://github.com/vankudothuadhinaik/event-window-engine/actions)
+
+---
+
 <details>
 <summary><strong>MORE BUILDS — ETL · TIME SERIES · FRONTEND</strong></summary>
 
-### 08 — HEALTHSTREAM ETL
+### 09 — HEALTHSTREAM ETL
 
 <img src="https://raw.githubusercontent.com/vankudothuadhinaik/vankudothuadhinaik/main/assets/dashboard-healthstream.svg" width="100%" alt="HealthStream ETL pipeline for validating, normalizing, deduplicating, and reporting synthetic encounter data"/>
 
@@ -202,7 +217,7 @@ A standard-library Python ETL pipeline for synthetic healthcare encounter events
 
 [VIEW SOURCE ↗](https://github.com/vankudothuadhinaik/HealthStream-ETL) · [CI RUNS ↗](https://github.com/vankudothuadhinaik/HealthStream-ETL/actions)
 
-### 09 — AQI PREDICTION
+### 10 — AQI PREDICTION
 
 <img src="https://raw.githubusercontent.com/vankudothuadhinaik/vankudothuadhinaik/main/assets/dashboard-aqi.svg" width="100%" alt="AQI forecasting evaluation chart showing chronological test window and persistence baseline"/>
 
@@ -210,7 +225,7 @@ A time-series forecasting exploration for Indian-city AQI with strict CSV valida
 
 [VIEW SOURCE ↗](https://github.com/vankudothuadhinaik/Predicting-the-AQI-of-Indian-Cities-Using-Machine-Learning) · [BASELINE CI ↗](https://github.com/vankudothuadhinaik/Predicting-the-AQI-of-Indian-Cities-Using-Machine-Learning/actions)
 
-### 10 — TODO LIST MANAGEMENT APPLICATION
+### 11 — TODO LIST MANAGEMENT APPLICATION
 
 <img src="https://raw.githubusercontent.com/vankudothuadhinaik/vankudothuadhinaik/main/assets/dashboard-todo-list.svg" width="100%" alt="Todo List Manager interface showing task entry, filters, completion states, and browser-local persistence"/>
 

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-labelledby="title desc">
+  <title id="title">Adhi Naik — backend, systems and data engineering</title>
+  <desc id="desc">A static, professional portfolio header with an engineering data-flow diagram.</desc>
+  <rect width="1200" height="260" rx="18" fill="#f4f7fb"/>
+  <path d="M0 0h1200v8H0z" fill="#087f8c"/>
+  <g font-family="Inter,Segoe UI,Arial,sans-serif">
+    <text x="54" y="62" fill="#526174" font-size="13" font-weight="700" letter-spacing="2">ENGINEERING PORTFOLIO</text>
+    <text x="54" y="124" fill="#142235" font-size="48" font-weight="700">Adhi Naik</text>
+    <text x="54" y="164" fill="#263b52" font-size="22">Backend · Data Engineering · C++ Systems</text>
+    <text x="54" y="206" fill="#526174" font-size="16">Integrated M.Tech · IIT (ISM) Dhanbad · Expected 2027</text>
+  </g>
+  <g fill="none" stroke="#9aabba" stroke-width="2">
+    <path d="M710 96h80m80 0h80m80 0h42M750 96v68h80m80 0h80m80 0h42"/>
+  </g>
+  <g font-family="Inter,Segoe UI,Arial,sans-serif" text-anchor="middle">
+    <g><rect x="650" y="62" width="122" height="68" rx="10" fill="#fff" stroke="#b6c3d0"/><text x="711" y="91" fill="#087f8c" font-size="13" font-weight="700">INPUT</text><text x="711" y="112" fill="#263b52" font-size="12">events · APIs</text></g>
+    <g><rect x="796" y="62" width="122" height="68" rx="10" fill="#fff" stroke="#b6c3d0"/><text x="857" y="91" fill="#087f8c" font-size="13" font-weight="700">VALIDATE</text><text x="857" y="112" fill="#263b52" font-size="12">invariants · tests</text></g>
+    <g><rect x="942" y="62" width="122" height="68" rx="10" fill="#fff" stroke="#b6c3d0"/><text x="1003" y="91" fill="#087f8c" font-size="13" font-weight="700">PROCESS</text><text x="1003" y="112" fill="#263b52" font-size="12">state · data</text></g>
+    <g><rect x="1088" y="62" width="86" height="68" rx="10" fill="#087f8c"/><text x="1131" y="91" fill="#fff" font-size="13" font-weight="700">VERIFY</text><text x="1131" y="112" fill="#e8ffff" font-size="12">evidence</text></g>
+    <g><rect x="796" y="164" width="122" height="54" rx="10" fill="#fff" stroke="#b6c3d0"/><text x="857" y="197" fill="#263b52" font-size="12">reliability</text></g>
+    <g><rect x="942" y="164" width="122" height="54" rx="10" fill="#fff" stroke="#b6c3d0"/><text x="1003" y="197" fill="#263b52" font-size="12">observability</text></g>
+    <g><rect x="1088" y="164" width="86" height="54" rx="10" fill="#fff" stroke="#b6c3d0"/><text x="1131" y="197" fill="#263b52" font-size="12">recovery</text></g>
+  </g>
+  <circle cx="790" cy="96" r="4" fill="#087f8c"/><circle cx="936" cy="96" r="4" fill="#087f8c"/><circle cx="1082" cy="96" r="4" fill="#087f8c"/>
+</svg>

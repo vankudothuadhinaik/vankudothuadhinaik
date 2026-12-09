@@ -36,13 +36,15 @@ def main() -> None:
                 if not root.tag.endswith("svg"):
                     raise SystemExit(f"Not an SVG root element: {path}")
                 for element in root.iter():
+                    if element.tag.endswith("animate") or element.tag.endswith("animateTransform"):
+                        raise SystemExit(f"Animated SVGs are not allowed in the profile README: {path}")
                     if element.tag.endswith("script"):
                         raise SystemExit(f"JavaScript is not allowed in GitHub README SVGs: {path}")
                     for key, value in element.attrib.items():
                         if key.endswith("href") and value and not value.startswith("#") and not value.startswith("data:"):
                             raise SystemExit(f"External resource reference is not self-contained: {path}: {value}")
             checked += 1
-    for required in ("hero.svg", "about-life.svg", "stack.svg", "id-dashboard.svg", "connect.svg", "contrib-heatmap.svg"):
+    for required in ("assets/profile-header.svg",):
         path = ROOT / required
         if not path.is_file():
             raise SystemExit(f"Required profile SVG missing: {required}")

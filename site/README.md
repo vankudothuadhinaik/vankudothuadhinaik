@@ -1,31 +1,29 @@
-# Adi Naik — Portfolio site
+# Adhi Naik — portfolio site
 
-A lightweight, responsive portfolio site for the profile at [github.com/vankudothuadhinaik](https://github.com/vankudothuadhinaik).
+A static portfolio for [github.com/vankudothuadhinaik](https://github.com/vankudothuadhinaik), built with semantic HTML, CSS, and a small amount of JavaScript.
 
 ## Run locally
 
-This is a static site with no build step:
+There is no build step or third-party runtime dependency:
 
 ```bash
 cd site
 python -m http.server 8000
 ```
 
-Open http://localhost:8000.
+Open <http://localhost:8000>.
+
+## Content
+
+- The featured-project and catalog sections cover 11 public repositories. Private repositories and the food-delivery project are not included.
+- Open-source cards link to upstream PRs. The page distinguishes 11 merged PRs from four open proposals; the profile README links to the full status ledger, including three closed without merge.
+- Project visuals are explanatory diagrams. Sample interface values are not live service data, deployed-system metrics, or benchmark claims.
+- Project scope, technology, and validation wording are based on the linked repository documentation. The AWS lakehouse is described as a demo; no cloud deployment is claimed.
 
 ## Deploy
 
-The `.github/workflows/deploy-portfolio.yml` workflow publishes this folder to GitHub Pages when changes reach `main` or when run manually. In repository Settings → Pages, select **GitHub Actions** as the build and deployment source if it is not already configured.
+The `.github/workflows/deploy-portfolio.yml` workflow publishes this folder to GitHub Pages when changes reach `main` or when it is run manually. Repository Pages settings should use GitHub Actions as the build and deployment source.
 
-## Content and assets
+## Accessibility and dependencies
 
-- Project descriptions, repositories, and contribution states are based on the linked public repositories and the existing profile README.
-- Project visuals are illustrative diagrams, not product screenshots or live metrics.
-- The selected-work section includes accessible filters for systems, backend, developer tools, security, and data projects.
-- The contact section includes a copy-email action with a fallback for browsers that block clipboard access.
-- The hero includes an original animated vector developer character, a matching talking-mouth variant, and an optional spoken introduction powered by the browser's built-in speech synthesis. The user must click the intro button; no audio is autoplayed and no third-party voice service is used. The character is illustrative, not a photographic likeness, and the generated voice is not a recording of Adi.
-- The résumé download and ID-card data section are omitted until a current résumé PDF is provided. No résumé facts or certifications are invented.
-
-## Accessibility and performance
-
-Semantic landmarks, keyboard focus styles, responsive layouts, reduced-motion support, accessible project filters, lazy-loaded project visuals, and no runtime framework dependencies are included. All illustration assets are bundled locally. The page has no third-party scripts, font downloads, or image-CDN dependencies.
+The page uses semantic landmarks, keyboard focus styles, responsive layouts, reduced-motion support, and locally bundled SVG assets. It has no framework runtime, remote font, analytics tracker, or third-party script dependency.

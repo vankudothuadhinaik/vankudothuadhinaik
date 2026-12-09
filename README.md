@@ -274,6 +274,9 @@ Preserve the caller’s timeout when registry changes wake the poll-based select
 
 Propagate `InterruptedError` from `kqueue` waits, with a regression test. A maintainer reported a passing local test run; the PR remains open. · [View proposal ↗](https://github.com/python/cpython/pull/160714)
 
+**OPEN-SOURCE STATUS CHECKED — 2026-12-09**
+Merged JVM-MCP contributions: [#401](https://github.com/oscarbol09/jvm-mcp/pull/401), [#402](https://github.com/oscarbol09/jvm-mcp/pull/402), and [#403](https://github.com/oscarbol09/jvm-mcp/pull/403). These PRs are listed as merged based on upstream GitHub state. The four open proposals are CPython #160714, speedate #115, pytest #15536, and mio #2064.
+
 **ATTRIBUTION NOTE**  
 jvm-mcp #230 belongs to another contributor (Chandu0501) and is merged upstream; it is not listed as your contribution. Your own jvm-mcp PRs #236, #238–#242, and #401–#403 are merged. The four open upstream proposals listed above are CPython #160714, speedate #115, pytest #15536, and mio #2064. The separate #230 PR is not your contribution.
 

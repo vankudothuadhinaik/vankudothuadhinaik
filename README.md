@@ -284,12 +284,15 @@ Selected reliability and security fixes merged into projects I maintain:
 - [RepoPilot #50](https://github.com/vankudothuadhinaik/RepoPilot/pull/50): update the optional MCP server for SDK 2.x and add compatibility coverage.
 - [RepoPilot #60](https://github.com/vankudothuadhinaik/RepoPilot/pull/60): reject evaluation citations that escape pinned source roots through symlinks, and constrain an incompatible OpenTelemetry API release; CI passed on Python 3.11 and 3.12.
 - [RepoPilot #62](https://github.com/vankudothuadhinaik/RepoPilot/pull/62): separate system policy from untrusted repository evidence in provider prompts and fail closed on a narrow set of explicit instruction-override patterns; tests cover the guard, and docs describe its limits.
+- [RepoPilot #64](https://github.com/vankudothuadhinaik/RepoPilot/pull/64): correct the README's lexical and multi-repository evaluation counts against the checked-in datasets.
 - [UPI Offline Mesh #16](https://github.com/vankudothuadhinaik/UPI_Without_Internet/pull/16): correct threat-model claims and document authentication gaps and release gates.
 - [UPI Offline Mesh #17](https://github.com/vankudothuadhinaik/UPI_Without_Internet/pull/17): add operator-key protection for demo operations and per-node HMAC authentication with replay checks for bridge ingestion; end-user identity and account authorization remain out of scope.
 - [FluxQueue #20](https://github.com/vankudothuadhinaik/FluxQueue/pull/20): bound handler waits and recover jobs from hung handlers.
 - [FluxQueue #31](https://github.com/vankudothuadhinaik/FluxQueue/pull/31): constrain an OpenTelemetry API version incompatible with FastAPI telemetry and refresh httpx/pytest-cov; CI, PostgreSQL integration, security, and CodeQL checks passed.
 - [FluxQueue #32](https://github.com/vankudothuadhinaik/FluxQueue/pull/32): persist queue metrics across API and worker processes with transactionally updated, sharded PostgreSQL counters and duration summaries.
 - [FluxQueue #34](https://github.com/vankudothuadhinaik/FluxQueue/pull/34): configure a bounded SQLite busy timeout for local concurrent writes, preserve PostgreSQL TLS options, and document a reproducible local enqueue comparison. CI, PostgreSQL integration, security, CodeQL, and changed-line coverage passed.
+- [FluxQueue #35](https://github.com/vankudothuadhinaik/FluxQueue/pull/35): return a safe 503 when the readiness database check cannot connect; the change passed CI, PostgreSQL integration, security, and CodeQL checks. The hosted service still needs its database/deployment issue resolved.
+- [AQI Forecasting #10](https://github.com/vankudothuadhinaik/Predicting-the-AQI-of-Indian-Cities-Using-Machine-Learning/pull/10): document dataset provenance and redistribution uncertainty, make notebook paths portable, and correct evaluation protocol numbering; notebook validation passed.
 - [StoreForge #24](https://github.com/vankudothuadhinaik/StoreForge/pull/24): fence stale repair-worker lease outcomes.
 - [Uptime Sentinel #19](https://github.com/vankudothuadhinaik/uptime-sentinel/pull/19): bound DNS validation on monitor creation and URL updates.
 

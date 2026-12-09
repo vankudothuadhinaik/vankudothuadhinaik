@@ -44,7 +44,7 @@ def main() -> None:
                         if key.endswith("href") and value and not value.startswith("#") and not value.startswith("data:"):
                             raise SystemExit(f"External resource reference is not self-contained: {path}: {value}")
             checked += 1
-    for required in ("assets/profile-header.svg",):
+    for required in ("assets/profile-header-v2.svg",):
         path = ROOT / required
         if not path.is_file():
             raise SystemExit(f"Required profile SVG missing: {required}")

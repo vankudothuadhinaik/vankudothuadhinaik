@@ -1,6 +1,6 @@
 <div align="center">
 
-![Adhi Naik — Backend, Data and Systems Engineering](./assets/profile-header.svg?v=2)
+![Adhi Naik — Backend, Data and Systems Engineering](./assets/profile-header-v2.svg)
 
 **Backend engineering · Data engineering · C++ systems**<br>
 Integrated M.Tech in Mathematics & Computing · IIT (ISM) Dhanbad · **May 2027**

@@ -13,24 +13,26 @@ I build and study software where correctness and reliability matter: backend ser
 
 ## Featured work
 
-| Project | What it demonstrates |
-| --- | --- |
-| [RepoPilot](https://github.com/vankudothuadhinaik/RepoPilot) · Python, FastAPI, SQLite, React, MCP | Local code indexing and evidence-linked search, including Python symbol extraction, APIs, MCP tools, and a dashboard. |
-| [FluxQueue](https://github.com/vankudothuadhinaik/FluxQueue) · Python, FastAPI, PostgreSQL | Durable multi-tenant job processing with leases, retries, idempotency, and dead-letter handling. |
-| [Low-Latency Matching Engine](https://github.com/vankudothuadhinaik/low-latency-matching-engine) · C++20, CMake | Price-time order matching, indexed cancellation, bounded event processing, concurrency checks, sanitizers, and workload-based benchmarks. |
-| [AWS Iceberg Lakehouse](https://github.com/vankudothuadhinaik/aws-lakehouse-pipeline) · Python, PySpark, Iceberg | Replayable synthetic events, schema checks, quarantine paths, table rebuilds, and Athena query examples. The repository distinguishes local validation from cloud deployment. |
-| [Event Window Engine](https://github.com/vankudothuadhinaik/event-window-engine) · Python | Event-time windows, watermarks, late data, exact decimal sums, and local checkpoint recovery. |
+| Project | What it demonstrates | Try it |
+| --- | --- | --- |
+| [RepoPilot](https://github.com/vankudothuadhinaik/RepoPilot) · Python, FastAPI, SQLite, React, MCP | Local code indexing and evidence-linked search, including Python symbol extraction, APIs, MCP tools, and a dashboard. | [Live search demo](https://repopilot-demo.onrender.com) |
+| [FluxQueue](https://github.com/vankudothuadhinaik/FluxQueue) · Python, FastAPI, PostgreSQL | Durable multi-tenant job processing with leases, retries, idempotency, and dead-letter handling. | [Live API docs](https://fluxqueue-demo.onrender.com/docs) |
+| [Low-Latency Matching Engine](https://github.com/vankudothuadhinaik/low-latency-matching-engine) · C++20, CMake | Price-time order matching, indexed cancellation, bounded event processing, concurrency checks, sanitizers, and workload-based benchmarks. | [Order book in the browser](https://vankudothuadhinaik.github.io/low-latency-matching-engine/) |
+| [AWS Iceberg Lakehouse](https://github.com/vankudothuadhinaik/aws-lakehouse-pipeline) · Python, PySpark, Iceberg | Replayable synthetic events, schema checks, quarantine paths, table rebuilds, and Athena query examples. The repository distinguishes local validation from cloud deployment. | [Data-quality rules playground](https://vankudothuadhinaik.github.io/aws-lakehouse-pipeline/) |
+| [Event Window Engine](https://github.com/vankudothuadhinaik/event-window-engine) · Python | Event-time windows, watermarks, late data, exact decimal sums, and local checkpoint recovery. | [Run it in the browser](https://vankudothuadhinaik.github.io/event-window-engine/) |
+
+The demos are free-tier hosted: the two Render ones sleep when idle, so the first request can take about a minute. The matching-engine page is a JavaScript port and the lakehouse page is a simulation of the Glue rules; each repository says so and tests them against the real implementation.
 
 ### Architecture snapshots
 
 The diagrams below explain system structure; they are not production screenshots, live dashboards, or deployment claims.
 
 <p align="center">
-  <img src="./assets/dashboard-repopilot.svg" width="49%" alt="RepoPilot indexing and evidence-search architecture" />
-  <img src="./assets/dashboard-fluxqueue.svg" width="49%" alt="FluxQueue job processing and retry architecture" />
+  <img src="./assets/dashboard-repopilot.svg?v=2026-12-10" width="49%" alt="RepoPilot indexing and evidence-search architecture" />
+  <img src="./assets/dashboard-fluxqueue.svg?v=2026-12-10" width="49%" alt="FluxQueue job processing and retry architecture" />
 </p>
 <p align="center">
-  <img src="./assets/dashboard-matching-engine.svg" width="70%" alt="Matching engine architecture and feature diagram" />
+  <img src="./assets/dashboard-matching-engine.svg?v=2026-12-10" width="70%" alt="Matching engine architecture and feature diagram" />
 </p>
 
 ## Open-source work

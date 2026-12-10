@@ -35,9 +35,9 @@ jobs:
           grep -q 'id="menuBtn" type="button"' site/index.html
           grep -q 'aria-expanded="false" aria-controls="navlinks"' site/index.html
           grep -q "document.addEventListener('keydown'" site/index.html
-          grep -q 'portfolio-architecture.svg' site/index.html
+          grep -q 'hero-workmap.svg' site/index.html
           python3 -c "from pathlib import Path; import json, re; s=Path('site/index.html').read_text(); m=re.search(r'<script type=\"application/ld\\+json\">([\\s\\S]*?)</script>', s); assert m, 'JSON-LD missing'; d=json.loads(m.group(1)); assert d.get('@type') == 'Person' and d.get('name') == 'Adhi Naik', 'JSON-LD profile invalid'"
-          test -s site/assets/portfolio-architecture.svg
+          test -s site/assets/hero-workmap.svg
           test -s site/assets/aws-lakehouse-architecture.svg
           test -s site/assets/event-window-engine.svg
           python3 -c "from pathlib import Path; import re; s=Path('site/index.html').read_text(); m=re.search(r'<script>([\\s\\S]*?)</script>', s); assert m, 'inline script missing'; Path('/tmp/portfolio-inline.js').write_text(m.group(1))"

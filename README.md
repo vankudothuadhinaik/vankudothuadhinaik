@@ -50,7 +50,7 @@ These links are pull requests to repositories outside my account. Statuses were 
 
 - [pytest-dev/pytest #15536](https://github.com/pytest-dev/pytest/pull/15536) — fix assertion summary width calculation.
 - [tokio-rs/mio #2064](https://github.com/tokio-rs/mio/pull/2064) — preserve poll timeout across registry wakes.
-- [python/cpython #160714](https://github.com/python/cpython/pull/160714) — propagate `InterruptedError` from kqueue wait.
+- [python/cpython #160714](https://github.com/python/cpython/pull/160714) — propagate `InterruptedError` from kqueue wait. An LGTM comment reports macOS testing; the PR remains open.
 
 ### Closed without merge · 4
 

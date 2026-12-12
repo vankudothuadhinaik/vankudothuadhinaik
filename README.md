@@ -38,7 +38,7 @@ The diagrams below explain system structure; they are not production screenshots
 
 ## Open-source work
 
-These links are pull requests to repositories outside my account. Statuses were checked against GitHub on **10 December 2026**.
+These links are pull requests to repositories outside my account. Statuses were checked against GitHub on **13 December 2026**.
 
 ### Merged upstream · 11
 
@@ -46,18 +46,18 @@ These links are pull requests to repositories outside my account. Statuses were 
 - **[chunklet-py](https://github.com/speedyk-005/chunklet-py):** [#107](https://github.com/speedyk-005/chunklet-py/pull/107) — make the batch wrapper picklable on Windows.
 - **[jvm-mcp](https://github.com/oscarbol09/jvm-mcp):** [#236](https://github.com/oscarbol09/jvm-mcp/pull/236), [#238](https://github.com/oscarbol09/jvm-mcp/pull/238), [#239](https://github.com/oscarbol09/jvm-mcp/pull/239), [#240](https://github.com/oscarbol09/jvm-mcp/pull/240), [#241](https://github.com/oscarbol09/jvm-mcp/pull/241), [#242](https://github.com/oscarbol09/jvm-mcp/pull/242), [#401](https://github.com/oscarbol09/jvm-mcp/pull/401), [#402](https://github.com/oscarbol09/jvm-mcp/pull/402), [#403](https://github.com/oscarbol09/jvm-mcp/pull/403) — JVM detection and diagnostics, JMX error handling, JSON parsing, installer behavior, and opt-in inspection.
 
-### Awaiting maintainer review · 4
+### Awaiting maintainer review · 3
 
-- [pydantic/speedate #115](https://github.com/pydantic/speedate/pull/115) — preserve timezone offset seconds.
 - [pytest-dev/pytest #15536](https://github.com/pytest-dev/pytest/pull/15536) — fix assertion summary width calculation.
 - [tokio-rs/mio #2064](https://github.com/tokio-rs/mio/pull/2064) — preserve poll timeout across registry wakes.
 - [python/cpython #160714](https://github.com/python/cpython/pull/160714) — propagate `InterruptedError` from kqueue wait.
 
-### Closed without merge · 3
+### Closed without merge · 4
 
 - [python/cpython #160703](https://github.com/python/cpython/pull/160703) — monitoring callback errors from `for` loops.
 - [python/cpython #163082](https://github.com/python/cpython/pull/163082) — clamp correlation coefficients to their documented range.
 - [rbspy/read-process-memory #26](https://github.com/rbspy/read-process-memory/pull/26) — FreeBSD short remote-read test coverage.
+- [pydantic/speedate #115](https://github.com/pydantic/speedate/pull/115) — preserve timezone offset seconds; closed by maintainers after equivalent work landed in [#116](https://github.com/pydantic/speedate/pull/116).
 
 ## More projects
 
